@@ -1,3 +1,4 @@
+#Rodrigo Contreras - 20604523K
 while true;do
 
 	clear
